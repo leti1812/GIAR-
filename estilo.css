@@ -1,0 +1,110 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    /* Fundo levemente azulado/acinzentado como na imagem */
+    background-color: #f0f4f8; 
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+/* CONTAINER (CARD BRANCO) */
+.container {
+    width: 100%;
+    max-width: 650px;
+    background: white;
+    padding: 50px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+/* TOPO */
+.topo {
+    margin-bottom: 30px;
+}
+
+.topo h2 {
+    color: #2d3748; /* Azul escuro acinzentado */
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.usuario {
+    font-size: 14px;
+    color: #a0aec0; /* Cinza claro igual à imagem */
+}
+
+/* MENU */
+.menu {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* BOTÕES (Seguindo o estilo do "Salvar Redação") */
+.botao {
+    display: block;
+    padding: 15px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    background-color: #4285f4; /* Azul vibrante da imagem */
+    color: white;
+    transition: background 0.2s ease;
+    border: none;
+}
+
+.botao h3 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.botao p {
+    font-size: 13px;
+    opacity: 0.9;
+    margin-top: 2px;
+}
+
+/* HOVER */
+.botao:hover {
+    background-color: #3367d6; /* Azul um pouco mais escuro ao passar o mouse */
+}
+
+/* BOTÃO SAIR (Estilo Link/Voltar da imagem) */
+.botao.sair {
+    background: transparent;
+    color: #4285f4;
+    padding-left: 0;
+    margin-top: 10px;
+    border-radius: 0;
+}
+
+.botao.sair h3 {
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.botao.sair p {
+    display: none; /* Esconde a descrição no botão de sair para parecer o link "Voltar" */
+}
+
+.botao.sair:hover {
+    background: transparent;
+    text-decoration: underline;
+}
+
+/* LINHA OPCIONAL (Se quiser manter, mas a imagem é bem limpa) */
+hr {
+    border: none;
+    height: 1px;
+    background: #edf2f7;
+    margin: 25px 0;
+}
